@@ -1,0 +1,10 @@
+body {
+    font-family: "Caveat", cursive;
+    background-color: rgb(255, 255, 255);
+    color: rgb(43, 0, 162);
+}
+header, footer {
+    background-color: #001f5b;
+    color: rgb(72, 23, 216);
+    padding: 15px;
+}
